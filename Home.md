@@ -1,5 +1,7 @@
 # How to build TangoSourceDistribution on Ubuntu 18.04LTS
 
+Thanks to **[@bourtemb](https://github.com/bourtemb)** for this info!
+
 Run configure command:
 
 `sudo ../configure --prefix=/home/reynald/install/tango --without-zlib --enable-mariadb --with-mysql-admin=root --with-mariadbclient-include="/usr/include/mysql" --with-mariadbclient-lib="/usr/lib/x86_64-linux-gnu" --enable-dbcreate --enable-dbserver=yes`
@@ -32,3 +34,4 @@ build:
 	database server:        yes
 	database schema create: yes
 ```
+
