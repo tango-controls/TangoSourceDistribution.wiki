@@ -29,8 +29,8 @@ Configuration (tango):
 	ZMQ PATH:               /usr
 	ZMQ VERSION:            4.2.5
 
-	JAVA PATH:              
-	JAVA VERSION:           10.0.1
+	JAVA PATH:              /usr/bin/java
+	JAVA VERSION:           1.8.0
 
 	MARIADB CLIENT LIB:  -L/usr/lib/x86_64-linux-gnu -lmariadb
 	MARIADB VERSION:     10.1.29-MariaDB
