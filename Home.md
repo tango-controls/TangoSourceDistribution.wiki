@@ -1,4 +1,4 @@
-# How to build TangoSourceDistribution on Ubuntu 18.04LTS
+# How to configure TangoSourceDistribution on Ubuntu 18.04LTS
 
 Thanks to **[@bourtemb](https://github.com/bourtemb)** for this info!
 
